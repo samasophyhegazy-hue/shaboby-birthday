@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaboby ❤️</title>
+
+    <style>
+        body {
+            background-color: #f5eee6;
+            font-family: Georgia, serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .card {
+            background: #fffaf4;
+            padding: 50px 30px;
+            border-radius: 25px;
+            box-shadow: 0 8px 25px #d8c8b8;
+            max-width: 450px;
+            margin: 20px;
+        }
+
+        h1 {
+            color: #9b6b59;
+            font-size: 35px;
+        }
+
+        p {
+            color: #8b7770;
+            font-size: 19px;
+            line-height: 1.8;
+        }
+
+        .heart {
+            color: #c77b7b;
+            font-size: 45px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="heart">♥</div>
+
+        <h1>Welcome to شابوبي</h1>
+
+        <p>
+            To my favorite person,<br>
+            You are my sweetest story. ❤️
+        </p>
+
+        <div class="heart">♥</div>
+    </div>
+
+</body>
+</html>
